@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ali Abo El-Naga — Network &amp; IT Engineer</title>
+<meta name="description" content="Portfolio of Ali Abo El-Naga, a Network & IT Engineer specializing in network infrastructure, routing, cybersecurity, and IT support. CCNA & Cisco CyberOps certified." />
+<meta name="author" content="Ali Abo El-Naga" />
+<meta name="theme-color" content="#060a12" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Ali Abo El-Naga — Network & IT Engineer" />
+<meta property="og:description" content="Network & IT Engineer building secure, reliable infrastructure. CCNA & Cisco CyberOps certified." />
+<meta property="og:image" content="assets/ali.png" />
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ali Abo El-Naga",
+  "jobTitle": "Network & IT Engineer",
+  "email": "mailto:aliaboalnaga9@gmail.com",
+  "telephone": "+201013030618",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Kafr Elshiekh",
+    "addressCountry": "EG"
+  },
+  "sameAs": ["https://www.linkedin.com/in/ali-aboalnaga-430497255"],
+  "knowsAbout": ["Computer Networking", "Routing", "Switching", "Cybersecurity", "IT Support", "Python", "C++"]
+}
+</script>
+</head>
+<body>
+
+<!-- animated backdrop -->
+<div class="bg-grid" aria-hidden="true"></div>
+<canvas id="network" aria-hidden="true"></canvas>
+<div class="spotlight" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Ali Abo El-Naga — home">
+    <span class="brand-mark">A</span>
+    <span class="brand-text">Ali<span class="accent">.</span>Abo&nbsp;El-Naga</span>
+  </a>
+  <nav class="nav-links" id="navLinks" aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#topology">Network</a>
+    <a href="#contact">Contact</a>
+    <span class="nav-status" title="Available for opportunities"><i></i>open&nbsp;to&nbsp;work</span>
+    <a class="nav-cta" href="assets/Ali-Abo-El-Naga-CV.pdf" download>Download CV</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span class="dot"></span>Network &amp; IT Engineer</p>
+        <h1 class="reveal" style="--d:.06s">
+          Ali Abo<br /><span class="grad">El-Naga</span>
+        </h1>
+        <p class="hero-lead reveal" style="--d:.12s">
+          I design, secure, and maintain the networks that keep organizations
+          connected — from routing and switching to cybersecurity and hands-on IT support.
+        </p>
+
+        <div class="hero-actions reveal" style="--d:.18s">
+          <a class="btn btn-primary" href="#contact">
+            Get in touch
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="assets/Ali-Abo-El-Naga-CV.pdf" download>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l4-4m-4 4l-4-4M4 21h16"/></svg>
+            Download CV
+          </a>
+        </div>
+
+        <ul class="hero-stats reveal" style="--d:.24s">
+          <li><strong>3</strong><span>Certifications</span></li>
+          <li><strong>3.85</strong><span>Diploma GPA</span></li>
+          <li><strong>2+</strong><span>Years in IT</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal" style="--d:.2s">
+        <div class="photo-wrap">
+          <div class="photo-orbit" aria-hidden="true">
+            <span class="orbit orbit-1"></span>
+            <span class="orbit orbit-2"></span>
+            <span class="orbit-node n1"></span>
+            <span class="orbit-node n2"></span>
+            <span class="orbit-node n3"></span>
+          </div>
+          <div class="photo-frame">
+            <img src="assets/ali.webp" alt="Portrait of Ali Abo El-Naga" width="732" height="861" />
+            <span class="scanline" aria-hidden="true"></span>
+            <span class="frame-tag">ID://ALI-ABO-ELNAGA</span>
+          </div>
+          <div class="chip chip-1">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            CCNA
+          </div>
+          <div class="chip chip-2">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            CyberOps
+          </div>
+          <div class="chip chip-3">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="currentColor" stroke="none"/><circle cx="16" cy="12" r="2" fill="currentColor" stroke="none"/><circle cx="10" cy="18" r="2" fill="currentColor" stroke="none"/></svg>
+            Routing
+          </div>
+        </div>
+
+        <div class="hud" aria-label="System status">
+          <div class="hud-row"><span>STATUS</span><b class="ok"><i></i>ONLINE</b></div>
+          <div class="hud-row"><span>LATENCY</span><b>12&nbsp;ms</b></div>
+          <div class="hud-row"><span>UPTIME</span><b>99.98%</b></div>
+        </div>
+      </div>
+    </div>
+
+    <a class="scroll-hint" href="#about" aria-label="Scroll to about">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Network Infrastructure</span><i>◆</i>
+      <span>Routing &amp; Switching</span><i>◆</i>
+      <span>Cybersecurity</span><i>◆</i>
+      <span>GNS3</span><i>◆</i>
+      <span>Packet Tracer</span><i>◆</i>
+      <span>Python</span><i>◆</i>
+      <span>C / C++</span><i>◆</i>
+      <span>IT Support</span><i>◆</i>
+      <span>Network Infrastructure</span><i>◆</i>
+      <span>Routing &amp; Switching</span><i>◆</i>
+      <span>Cybersecurity</span><i>◆</i>
+      <span>GNS3</span><i>◆</i>
+      <span>Packet Tracer</span><i>◆</i>
+      <span>Python</span><i>◆</i>
+      <span>C / C++</span><i>◆</i>
+      <span>IT Support</span><i>◆</i>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dot"></span><span class="sec-num">01</span>About</p>
+        <h2>Engineering reliable, <span class="grad">secure networks</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            Motivated <strong>Network &amp; IT Engineer</strong> with a solid foundation in networking,
+            IT infrastructure, and systems administration. I configure, troubleshoot, and maintain
+            network infrastructure — routers, switches, firewalls, and related systems.
+          </p>
+          <p>
+            I'm eager to support IT operations, optimize network performance, and ensure secure and
+            reliable infrastructure. Quick to learn new technologies, with strong problem-solving,
+            communication, and teamwork skills — committed to continuous growth in Network
+            Engineering and IT.
+          </p>
+          <div class="about-tags">
+            <span>Routers</span><span>Switches</span><span>Firewalls</span><span>TCP/IP</span>
+          </div>
+        </div>
+
+        <div class="terminal reveal" style="--d:.08s" aria-label="Interactive terminal">
+          <div class="term-bar">
+            <span class="term-dots"><i></i><i></i><i></i></span>
+            <span class="term-title">ali@portfolio: ~</span>
+            <span class="term-badge">bash</span>
+          </div>
+          <div class="term-body" id="termBody">
+            <div class="term-line"><span class="tp">ali@portfolio:~$</span> whoami</div>
+            <div class="term-out">Ali Abo El-Naga — Network &amp; IT Engineer</div>
+            <div class="term-line"><span class="tp">ali@portfolio:~$</span> cat skills.txt</div>
+            <div class="term-out">networking · routing · switching · security · python</div>
+            <div class="term-line"><span class="tp">ali@portfolio:~$</span> ping -c 1 recruiters</div>
+            <div class="term-out ok">64 bytes from recruiters: icmp_seq=1 ttl=64 time=0.4 ms — ready to connect</div>
+          </div>
+          <form class="term-input" id="termForm">
+            <span class="tp">ali@portfolio:~$</span>
+            <input id="termInput" type="text" autocomplete="off" spellcheck="false" aria-label="Terminal command" placeholder="type 'help'" />
+          </form>
+        </div>
+      </div>
+
+      <div class="about-cards about-cards-wide">
+        <div class="info-card reveal">
+          <span class="info-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <div><h4>Location</h4><p>Kafr Elshiekh, Egypt</p></div>
+        </div>
+        <div class="info-card reveal" style="--d:.06s">
+          <span class="info-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14M5 12h14M5 16h8"/></svg>
+          </span>
+          <div><h4>Languages</h4><p>Arabic · English</p></div>
+        </div>
+        <div class="info-card reveal" style="--d:.12s">
+          <span class="info-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7-6.3-4.5L5.7 20l2.3-7-6-4.4h7.6z"/></svg>
+          </span>
+          <div><h4>Focus</h4><p>Networks · Security · IT Ops</p></div>
+        </div>
+        <div class="info-card reveal" style="--d:.18s">
+          <span class="info-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </span>
+          <div><h4>Education</h4><p>B.Sc. Communications &amp; Computer Eng.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NETWORK TOPOLOGY -->
+  <section id="topology" class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dot"></span><span class="sec-num">02</span>Network Lab</p>
+        <h2>From the internet to the <span class="grad">endpoint</span></h2>
+        <p class="section-sub">
+          A reference topology I build and test in GNS3 and Cisco Packet Tracer — routing,
+          switching, segmentation, and security enforced at every hop.
+        </p>
+      </div>
+
+      <div class="topo-card reveal">
+        <div class="topo-head">
+          <span class="mono">topology://home-lab</span>
+          <span class="topo-live"><i></i>LIVE</span>
+        </div>
+
+        <div class="topo-scroll">
+          <svg class="topo-svg" viewBox="0 0 900 380" role="img" aria-label="Network topology: internet to firewall, core switch, server, wireless access point and workstation">
+          <defs>
+            <linearGradient id="nodeGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffffff" stop-opacity=".07"/>
+              <stop offset="1" stop-color="#ffffff" stop-opacity=".02"/>
+            </linearGradient>
+            <linearGradient id="edgeGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#3ce6a4"/>
+              <stop offset="1" stop-color="#4d8dff"/>
+            </linearGradient>
+            <filter id="pktGlow" x="-200%" y="-200%" width="400%" height="400%">
+              <feGaussianBlur stdDeviation="2.4" result="b"/>
+              <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+            <style>
+              .node rect { fill: url(#nodeGrad); stroke: rgba(255,255,255,.16); }
+              .node:hover rect { stroke: rgba(60,230,164,.6); }
+              .node text { fill: #e9eefb; font-family: "Space Grotesk", sans-serif; font-size: 12.5px; font-weight: 600; }
+              .node .sub { fill: #93a0ba; font-family: "JetBrains Mono", monospace; font-size: 8.5px; font-weight: 400; letter-spacing: .06em; }
+              .node .ico { stroke: #3ce6a4; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+              .link { stroke: rgba(120, 160, 220, .35); stroke-width: 1.4; fill: none; stroke-dasharray: 5 7; animation: dash 1.4s linear infinite; }
+              .link.secure { stroke: rgba(60, 230, 164, .38); }
+              @keyframes dash { to { stroke-dashoffset: -24; } }
+              .pkt { fill: #3ce6a4; filter: url(#pktGlow); }
+              .pkt.blue { fill: #6aa6ff; }
+              .vlan { fill: #7d8aa5; font-family: "JetBrains Mono", monospace; font-size: 8px; letter-spacing: .1em; }
+            </style>
+          </defs>
+
+          <!-- links -->
+          <path class="link" id="p1" d="M146,190 L184,190"/>
+          <path class="link secure" id="p2" d="M316,190 L384,190"/>
+          <path class="link" id="p3" d="M516,172 C560,140 585,105 614,88"/>
+          <path class="link" id="p4" d="M516,190 L614,190"/>
+          <path class="link" id="p5" d="M516,208 C560,245 585,278 614,292"/>
+
+          <text class="vlan" x="148" y="180">WAN</text>
+          <text class="vlan" x="318" y="180">FILTERED</text>
+          <text class="vlan" x="548" y="128">VLAN 20</text>
+          <text class="vlan" x="548" y="182">VLAN 10</text>
+          <text class="vlan" x="548" y="262">VLAN 30</text>
+
+          <!-- internet -->
+          <g class="node">
+            <rect x="14" y="155" width="132" height="70" rx="12"/>
+            <g class="ico" transform="translate(28,179)">
+              <circle cx="11" cy="11" r="10"/>
+              <path d="M1 11h20M11 1c5 5 5 15 0 20M11 1c-5 5-5 15 0 20"/>
+            </g>
+            <text x="62" y="186">INTERNET</text>
+            <text class="sub" x="62" y="201">PUBLIC / WAN</text>
+          </g>
+
+          <!-- firewall -->
+          <g class="node">
+            <rect x="184" y="155" width="132" height="70" rx="12"/>
+            <g class="ico" transform="translate(198,179)">
+              <path d="M11 1 2 5v6c0 5 4 8 9 9 5-1 9-4 9-9V5z"/>
+              <path d="M7 11l3 3 5-6"/>
+            </g>
+            <text x="232" y="186">FIREWALL</text>
+            <text class="sub" x="232" y="201">ACL / NAT / IDS</text>
+          </g>
+
+          <!-- core switch -->
+          <g class="node">
+            <rect x="384" y="155" width="132" height="70" rx="12"/>
+            <g class="ico" transform="translate(398,179)">
+              <rect x="1" y="4" width="20" height="14" rx="2"/>
+              <path d="M5 8h.01M9 8h.01M13 8h.01M17 8h.01M5 12h12"/>
+            </g>
+            <text x="432" y="186">CORE SWITCH</text>
+            <text class="sub" x="432" y="201">L2 / L3 · VLANs</text>
+          </g>
+
+          <!-- server -->
+          <g class="node">
+            <rect x="614" y="47" width="132" height="70" rx="12"/>
+            <g class="ico" transform="translate(628,71)">
+              <rect x="2" y="1" width="18" height="20" rx="2"/>
+              <path d="M6 6h10M6 10h10M6 14h6"/><circle cx="16" cy="17" r="1" fill="#3ce6a4" stroke="none"/>
+            </g>
+            <text x="662" y="78">SERVER</text>
+            <text class="sub" x="662" y="93">DNS / DHCP / WEB</text>
+          </g>
+
+          <!-- access point -->
+          <g class="node">
+            <rect x="614" y="155" width="132" height="70" rx="12"/>
+            <g class="ico" transform="translate(628,179)">
+              <path d="M3 15a12 12 0 0 1 16 0M6 11a8 8 0 0 1 10 0M9 7a4 4 0 0 1 4 0"/>
+              <circle cx="11" cy="18" r="1.4" fill="#3ce6a4" stroke="none"/>
+            </g>
+            <text x="662" y="186">ACCESS POINT</text>
+            <text class="sub" x="662" y="201">WLAN · WPA3</text>
+          </g>
+
+          <!-- workstation -->
+          <g class="node">
+            <rect x="614" y="265" width="132" height="70" rx="12"/>
+            <g class="ico" transform="translate(628,289)">
+              <rect x="1" y="2" width="20" height="13" rx="2"/>
+              <path d="M7 20h8M11 15v5"/>
+            </g>
+            <text x="662" y="296">WORKSTATION</text>
+            <text class="sub" x="662" y="311">ENDPOINT</text>
+          </g>
+
+          <!-- animated packets -->
+          <circle class="pkt" r="3"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+          <circle class="pkt" r="3"><animateMotion dur="2.2s" begin="1.1s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+          <circle class="pkt" r="3"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+          <circle class="pkt blue" r="3"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+          <circle class="pkt" r="3"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+          <circle class="pkt blue" r="3"><animateMotion dur="2.4s" begin=".8s" repeatCount="indefinite"><mpath href="#p5"/></animateMotion></circle>
+          </svg>
+        </div>
+        <p class="topo-swipe">swipe to explore the topology →</p>
+
+        <div class="topo-foot">
+          <div class="topo-legend">
+            <span><i class="lg-dot"></i>Traffic</span>
+            <span><i class="lg-sec"></i>Secured segment</span>
+            <span><i class="lg-vlan"></i>VLAN segmentation</span>
+          </div>
+          <div class="topo-proto">
+            <span>OSPF</span><span>VLANs</span><span>ACLs</span><span>NAT</span><span>WPA3</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dot"></span><span class="sec-num">03</span>Skills</p>
+        <h2>What I <span class="grad">work with</span></h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <div class="skill-head">
+            <span class="skill-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="14" width="20" height="6" rx="2"/><path d="M6 17h.01M10 17h.01"/><path d="M12 14V4m0 0L8 8m4-4l4 4"/></svg>
+            </span>
+            <h3>Networking</h3>
+          </div>
+          <ul class="tags">
+            <li>Network Infrastructure</li>
+            <li>Network Protocols</li>
+            <li>Routing Protocols</li>
+            <li>Layer 3 Implementation</li>
+            <li>Switching</li>
+            <li>Firewalls</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal" style="--d:.06s">
+          <div class="skill-head">
+            <span class="skill-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </span>
+            <h3>Cybersecurity</h3>
+          </div>
+          <ul class="tags">
+            <li>Threat Hunting</li>
+            <li>Zero Trust</li>
+            <li>Security Monitoring</li>
+            <li>Intrusion Analysis</li>
+            <li>Traffic Analysis</li>
+            <li>Vulnerability Mgmt.</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal" style="--d:.12s">
+          <div class="skill-head">
+            <span class="skill-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 5l-2 14"/></svg>
+            </span>
+            <h3>Programming</h3>
+          </div>
+          <ul class="tags">
+            <li>C</li>
+            <li>C++</li>
+            <li>Embedded C</li>
+            <li>Java</li>
+            <li>Python</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal" style="--d:.18s">
+          <div class="skill-head">
+            <span class="skill-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            </span>
+            <h3>Tools &amp; Simulation</h3>
+          </div>
+          <ul class="tags">
+            <li>GNS3</li>
+            <li>Cisco Packet Tracer</li>
+            <li>MATLAB</li>
+            <li>Proteus</li>
+            <li>Altium Designer</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal" style="--d:.24s">
+          <div class="skill-head">
+            <span class="skill-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+            </span>
+            <h3>IT Support</h3>
+          </div>
+          <ul class="tags">
+            <li>Hardware &amp; Software Setup</li>
+            <li>Troubleshooting</li>
+            <li>System Monitoring</li>
+            <li>Security Upgrades</li>
+            <li>Printers &amp; Scanners</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal" style="--d:.3s">
+          <div class="skill-head">
+            <span class="skill-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5m0 14h16"/><path d="M8 15l3-4 3 2 4-6"/></svg>
+            </span>
+            <h3>Engineering</h3>
+          </div>
+          <ul class="tags">
+            <li>ADAS Systems</li>
+            <li>Mechatronics</li>
+            <li>Electronics</li>
+            <li>Embedded Systems</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dot"></span><span class="sec-num">04</span>Experience</p>
+        <h2>Where I've <span class="grad">worked</span></h2>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item reveal">
+          <span class="tl-dot"></span>
+          <div class="tl-card">
+            <div class="tl-top">
+              <div>
+                <h3>Teaching Assistant</h3>
+                <p class="tl-org">Department of Communications &amp; Computer Engineering · El Shorouk Academy, Egypt</p>
+              </div>
+              <span class="tl-date">Feb 2026 — Present</span>
+            </div>
+            <ul class="tl-list">
+              <li>Assisted in teaching undergraduate courses in Communications and Computer Engineering.</li>
+              <li>Guided students through coursework, projects, and technical assignments.</li>
+              <li>Prepared instructional materials, quizzes, and examinations.</li>
+              <li>Evaluated students' performance and provided academic support.</li>
+              <li>Participated in academic research and departmental activities.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="tl-item reveal" style="--d:.06s">
+          <span class="tl-dot"></span>
+          <div class="tl-card">
+            <div class="tl-top">
+              <div>
+                <h3>IT Support Specialist</h3>
+                <p class="tl-org">Versay Company</p>
+              </div>
+              <span class="tl-date">Dec 2024 — Feb 2026</span>
+            </div>
+            <ul class="tl-list">
+              <li>Installed and configured computer hardware, software, systems, networks, printers, and scanners.</li>
+              <li>Troubleshot system and network issues, diagnosing and resolving hardware/software faults.</li>
+              <li>Monitored and maintained computer systems and networks, responding to service issues and requests.</li>
+              <li>Ensured security and applied upgrades to desktops and laptops, maintaining firewall and virus protection.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="tl-item reveal" style="--d:.12s">
+          <span class="tl-dot"></span>
+          <div class="tl-card">
+            <div class="tl-top">
+              <div>
+                <h3>Network &amp; Cybersecurity Trainee</h3>
+                <p class="tl-org">National Telecommunication Institute (NTI)</p>
+              </div>
+              <span class="tl-date">Aug 2024 — Jan 2025</span>
+            </div>
+            <ul class="tl-list">
+              <li>CCNA track — Introduction to Networks; Switching, Routing &amp; Wireless Essentials; Enterprise Networking, Security &amp; Automation.</li>
+              <li>CyberOps — security concepts: malware, threat hunting, and zero trust.</li>
+              <li>Security monitoring, attack identification across networks, web apps, and endpoints.</li>
+              <li>Network intrusion analysis, troubleshooting, and traffic monitoring.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dot"></span><span class="sec-num">05</span>Education</p>
+        <h2>Academic <span class="grad">background</span></h2>
+      </div>
+
+      <div class="edu-grid">
+        <article class="edu-card reveal">
+          <span class="edu-badge">B.Sc.</span>
+          <h3>Communication &amp; Computer Engineering</h3>
+          <p class="edu-school">Faculty of Engineering at Shoubra — Benha University</p>
+          <p class="edu-meta">Sep 2020 — Jan 2025 · Very Good · GPA 3.10</p>
+          <p class="edu-note">
+            <strong>Graduation Project:</strong> ADAS System — “Traffic Collision Avoidance” · Grade: Excellent
+          </p>
+        </article>
+
+        <article class="edu-card reveal" style="--d:.06s">
+          <span class="edu-badge">Diploma</span>
+          <h3>Higher Diploma in Mechatronics Engineering</h3>
+          <p class="edu-school">Arab Academy for Science, Technology &amp; Maritime Transport</p>
+          <p class="edu-meta">Sep 2016 — Jan 2019 · Excellent · GPA 3.85</p>
+        </article>
+
+        <article class="edu-card reveal" style="--d:.12s">
+          <span class="edu-badge">BTEC</span>
+          <h3>Higher National Diploma — Electrical &amp; Electronic Engineering</h3>
+          <p class="edu-school">Pearson College</p>
+          <p class="edu-meta">Sep 2016 — Jan 2019 · Distinction</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dot"></span><span class="sec-num">06</span>Certifications</p>
+        <h2>Verified <span class="grad">credentials</span></h2>
+      </div>
+
+      <div class="cert-grid">
+        <article class="cert-card reveal">
+          <span class="cert-icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-2.5L17 22l-1.5-8"/></svg>
+          </span>
+          <div>
+            <h3>CCNA</h3>
+            <p>Cisco Certified Network Associate</p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal" style="--d:.06s">
+          <span class="cert-icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+          </span>
+          <div>
+            <h3>CyberOps Associate</h3>
+            <p>Cisco Certified Cybersecurity Associate</p>
+          </div>
+        </article>
+
+        <article class="cert-card reveal" style="--d:.12s">
+          <span class="cert-icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </span>
+          <div>
+            <h3>HCIA Security V3.0</h3>
+            <p>Huawei Certified ICT Associate — Security</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="container contact-grid">
+      <div class="contact-copy reveal">
+        <p class="eyebrow"><span class="dot"></span><span class="sec-num">07</span>Contact</p>
+        <h2>Let's build something <span class="grad">reliable</span> together.</h2>
+        <p class="contact-lead">
+          Open to opportunities in network engineering, IT infrastructure, and cybersecurity.
+          Drop a message — I usually reply within a day.
+        </p>
+
+        <div class="contact-links">
+          <a class="contact-link" href="mailto:aliaboalnaga9@gmail.com">
+            <span class="ci">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+            </span>
+            <span><small>Email</small>aliaboalnaga9@gmail.com</span>
+          </a>
+          <a class="contact-link" href="tel:+201013030618">
+            <span class="ci">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2.1z"/></svg>
+            </span>
+            <span><small>Phone</small>+20 101 303 0618</span>
+          </a>
+          <a class="contact-link" href="https://www.linkedin.com/in/ali-aboalnaga-430497255" target="_blank" rel="noopener">
+            <span class="ci">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.1 21 14.2V21h-4v-6c0-1.43-.03-3.27-2-3.27-2 0-2.3 1.56-2.3 3.17V21H9z"/></svg>
+            </span>
+            <span><small>LinkedIn</small>ali-aboalnaga</span>
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@company.com" required />
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about the role or project…" required></textarea>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit">
+          Send message
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4 20-7z"/></svg>
+        </button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p class="foot-cmd">
+      <span class="tp">ali@portfolio:~$</span>
+      <span>echo "thanks for visiting"</span>
+      <span class="foot-out">→ connection closed.</span>
+      <span class="cursor" aria-hidden="true"></span>
+    </p>
+  </div>
+  <div class="container footer-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">A</span>
+      <span class="brand-text">Ali<span class="accent">.</span>Abo&nbsp;El-Naga</span>
+    </a>
+    <p>© <span id="year">2026</span> Ali Abo El-Naga. Network &amp; IT Engineer.</p>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/ali-aboalnaga-430497255" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:aliaboalnaga9@gmail.com">Email</a>
+      <a href="assets/Ali-Abo-El-Naga-CV.pdf" download>CV</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
